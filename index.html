@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AltiHire — Africa Placement for Operations, Security, Logistics and Crisis Response</title>
+<meta name="description" content="AltiHire is the Africa placement brand of AltiMentum Global LLC. Placement only: signed agreement before any introduction, a shortlist of three background-checked candidates in five working days, and candidates never pay anything, ever.">
+<style>
+:root{
+  --green:#1E4634; --green-deep:#143327; --ivory:#F7F3EA; --ivory-soft:#FBF8F1;
+  --gold:#C9A227; --gold-soft:#E9DFAF; --ink:#22302A; --muted:#5C6B62; --line:#DDD5C2;
+  --card:#FFFFFF;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--ivory);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+a{color:var(--green)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+header{background:var(--green-deep);border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:18px;flex-wrap:wrap;padding:10px 0}
+.brand{font-size:29px;color:var(--ivory);letter-spacing:-.5px;text-decoration:none}
+.brand span{color:var(--gold)}
+.brand small{display:block;font-size:10.5px;letter-spacing:2.2px;text-transform:uppercase;color:#CFC7AE;font-family:Georgia,serif}
+nav.main{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav.main a{color:var(--ivory);text-decoration:none;font-size:14.5px}
+nav.main a:hover{color:var(--gold-soft)}
+.lang-toggle{display:flex;border:1px solid var(--gold);border-radius:999px;overflow:hidden}
+.lang-toggle button{background:transparent;border:0;color:var(--ivory);padding:7px 14px;font-family:Georgia,serif;font-size:13px;cursor:pointer;letter-spacing:1px}
+.lang-toggle button.active{background:var(--gold);color:var(--green-deep);font-weight:bold}
+.btn{display:inline-block;background:var(--gold);color:var(--green-deep);border:1px solid var(--gold);padding:12px 22px;border-radius:3px;text-decoration:none;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ivory);border-color:var(--ivory)}
+.btn.dark{background:var(--green);color:var(--ivory);border-color:var(--green)}
+.hero{background:linear-gradient(118deg,var(--green-deep) 0%,var(--green) 62%,#2A5A44 100%);color:var(--ivory);padding:96px 0 104px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .75fr;gap:60px;align-items:center}
+.eyebrow{font-size:11.5px;text-transform:uppercase;letter-spacing:2.6px;color:var(--gold);margin:0 0 14px}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero h1{font-weight:normal;font-size:clamp(40px,4.8vw,64px);line-height:1.13;margin:0 0 20px;letter-spacing:-1px}
+.hero p.lede{font-size:18.5px;line-height:1.7;color:#EDE7D3;max-width:640px;margin:0 0 26px}
+.hero aside{border:1px solid rgba(201,162,39,.55);background:rgba(20,51,39,.55);padding:30px 32px}
+.hero aside strong{display:block;font-weight:normal;font-size:27px;line-height:1.3;margin:8px 0 12px;color:#fff}
+.hero aside p{font-size:15px;color:#E4DCC4;margin:0 0 12px}
+.hero aside p:last-child{margin-bottom:0}
+.section{padding:78px 0}
+.section.alt{background:var(--ivory-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section h2{font-weight:normal;color:var(--green);font-size:38px;line-height:1.2;margin:0 0 16px;letter-spacing:-.5px}
+.section h3{font-weight:normal;color:var(--green)}
+.muted{color:var(--muted);line-height:1.75}
+.lead{font-size:17.5px;max-width:860px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);padding:26px}
+.card b.num{font-size:28px;font-weight:normal;color:var(--gold);display:block;margin-bottom:8px}
+.card h3{font-size:21px;margin:0 0 10px}
+.card p{color:var(--muted);line-height:1.65;font-size:15px;margin:0}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15px;line-height:1.7}
+.steps{counter-reset:step;margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--card);border:1px solid var(--line);padding:24px 26px}
+.step .n{color:var(--gold);font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.step h3{font-size:19.5px;margin:8px 0 8px}
+.step p{color:var(--muted);font-size:14.5px;line-height:1.65;margin:0}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.job{background:var(--card);border:1px solid var(--line);padding:24px 26px;display:flex;flex-direction:column}
+.job .tag{color:#8A6D1F;text-transform:uppercase;font-size:11px;letter-spacing:1.6px;margin-bottom:8px}
+.job h3{font-size:21.5px;margin:0 0 6px;line-height:1.3}
+.job .org{font-size:16px;color:var(--ink);margin:0 0 14px}
+.job dl{margin:0 0 16px;font-size:14.5px;color:var(--muted)}
+.job dl div{display:flex;gap:8px}
+.job dt{font-style:italic;min-width:118px;color:#77837B}
+.job dd{margin:0;color:var(--ink)}
+.job footer{margin-top:auto;border-top:1px solid var(--line);padding-top:14px}
+.job footer a{color:var(--green);text-decoration:underline;text-underline-offset:4px;font-size:15px}
+.verify-line{margin-top:26px;border-left:3px solid var(--gold);background:#FDFBF5;padding:16px 20px;font-size:14.5px;color:var(--muted);line-height:1.7}
+.notice{background:var(--green);color:var(--ivory);padding:30px 32px;border-top:3px solid var(--gold)}
+.notice h3{color:#fff;font-size:23px;margin:0 0 10px}
+.notice p{color:#EDE7D3;margin:0;line-height:1.7}
+.notice a{color:var(--gold-soft)}
+footer.site{background:var(--green-deep);color:#D9D2B8;padding:52px 0 44px;border-top:3px solid var(--gold)}
+footer.site .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+footer.site .brand{font-size:26px}
+footer.site small{line-height:1.9;font-size:13.5px;color:#B9B198}
+footer.site a{color:var(--gold-soft)}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--green);border-radius:999px;padding:5px 14px;font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:16px}
+@media(max-width:980px){.grid5{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.hero-grid,.grid2{grid-template-columns:1fr}.grid3,.jobs{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero{padding:62px 0 70px}.section{padding:54px 0}nav.main{gap:14px}}
+@media(max-width:520px){.grid5{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Alti<span>Hire</span>
+      <small data-en="A brand of AltiMentum Global LLC" data-fr="Une marque d'AltiMentum Global LLC">A brand of AltiMentum Global LLC</small>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#model" data-en="Our model" data-fr="Notre modèle">Our model</a>
+      <a href="#verticals" data-en="Verticals" data-fr="Secteurs">Verticals</a>
+      <a href="#process" data-en="How we work" data-fr="Notre méthode">How we work</a>
+      <a href="#vetting" data-en="Vetting" data-fr="Vérifications">Vetting</a>
+      <a href="#vacancies" data-en="Vacancies" data-fr="Postes vérifiés">Vacancies</a>
+      <a href="#opening" data-en="Opening soon" data-fr="Ouverture prochaine">Opening soon</a>
+      <span class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-fr" onclick="setLang('fr')">FR</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-en="Africa placement · Operations · Security · Logistics · Crisis response" data-fr="Placement en Afrique · Opérations · Sécurité · Logistique · Réponse aux crises">Africa placement · Operations · Security · Logistics · Crisis response</p>
+        <h1 data-en="Senior people, placed where the work is hardest." data-fr="Des cadres expérimentés, placés là où le travail est le plus exigeant.">Senior people, placed where the work is hardest.</h1>
+        <p class="lede" data-en="AltiHire places experienced professionals with humanitarian, development and mission-driven organisations working across Africa. We are a placement service only: the hiring organisation employs, and AltiHire stands behind every introduction it makes." data-fr="AltiHire place des professionnels expérimentés auprès d'organisations humanitaires, de développement et à mission qui travaillent à travers l'Afrique. Nous sommes un service de placement, uniquement : c'est l'organisation qui recrute qui emploie, et AltiHire répond de chaque présentation qu'elle fait.">AltiHire places experienced professionals with humanitarian, development and mission-driven organisations working across Africa. We are a placement service only: the hiring organisation employs, and AltiHire stands behind every introduction it makes.</p>
+        <a class="btn" href="#vacancies" data-en="See verified vacancies" data-fr="Voir les postes vérifiés">See verified vacancies</a>
+        &nbsp;
+        <a class="btn ghost" href="#opening" data-en="Client &amp; roster intake" data-fr="Demandes clients et vivier">Client &amp; roster intake</a>
+      </div>
+      <aside>
+        <p class="eyebrow" data-en="The AltiHire promise" data-fr="L'engagement AltiHire">The AltiHire promise</p>
+        <strong data-en="Candidates never pay anything. Ever." data-fr="Les candidats ne paient jamais rien. Jamais.">Candidates never pay anything. Ever.</strong>
+        <p data-en="The hiring organisation pays a success fee when a placed candidate starts. No fee, charge or cost of any kind is ever asked of a candidate." data-fr="L'organisation qui recrute paie des honoraires de réussite lorsqu'un candidat placé prend son poste. Aucun frais, d'aucune nature, n'est jamais demandé à un candidat.">The hiring organisation pays a success fee when a placed candidate starts. No fee, charge or cost of any kind is ever asked of a candidate.</p>
+        <p data-en="A shortlist of three background-checked candidates, within five working days of a signed agreement." data-fr="Une liste restreinte de trois candidats vérifiés, dans les cinq jours ouvrables suivant la signature d'un accord.">A shortlist of three background-checked candidates, within five working days of a signed agreement.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- MODEL -->
+  <section class="section" id="model">
+    <div class="wrap">
+      <span class="pill" data-en="Our model" data-fr="Notre modèle">Our model</span>
+      <h2 data-en="Placement only. Clear terms, in writing, before anyone is introduced." data-fr="Placement uniquement. Des conditions claires, par écrit, avant toute présentation.">Placement only. Clear terms, in writing, before anyone is introduced.</h2>
+      <p class="muted lead" data-en="AltiHire never employs, pays, deploys or runs payroll for placed candidates. The hiring organisation is the employer, on its own contract and its own terms. Our work begins with a signed placement agreement and ends only after the placement has settled." data-fr="AltiHire n'emploie, ne paie, ne déploie et ne gère la paie d'aucun candidat placé. L'organisation qui recrute est l'employeur, sous son propre contrat et ses propres conditions. Notre travail commence par un accord de placement signé et ne s'achève qu'une fois le placement stabilisé.">AltiHire never employs, pays, deploys or runs payroll for placed candidates. The hiring organisation is the employer, on its own contract and its own terms. Our work begins with a signed placement agreement and ends only after the placement has settled.</p>
+      <div class="grid3">
+        <div class="card">
+          <b class="num">01</b>
+          <h3 data-en="Signed agreement first" data-fr="Un accord signé d'abord">Signed agreement first</h3>
+          <p data-en="No introduction is made before a placement agreement is signed. Fees, the guarantee window and each side's obligations are settled in writing, in advance." data-fr="Aucune présentation n'est faite avant la signature d'un accord de placement. Les honoraires, la période de garantie et les obligations de chaque partie sont fixés par écrit, à l'avance.">No introduction is made before a placement agreement is signed. Fees, the guarantee window and each side's obligations are settled in writing, in advance.</p>
+        </div>
+        <div class="card">
+          <b class="num">02</b>
+          <h3 data-en="The employer pays, on success" data-fr="L'employeur paie, au succès">The employer pays, on success</h3>
+          <p data-en="The hiring organisation pays a success fee when a placed candidate starts. Candidates never pay anything, at any stage, for any reason." data-fr="L'organisation qui recrute paie des honoraires de réussite lorsqu'un candidat placé prend son poste. Les candidats ne paient jamais rien, à aucun stade, pour aucune raison.">The hiring organisation pays a success fee when a placed candidate starts. Candidates never pay anything, at any stage, for any reason.</p>
+        </div>
+        <div class="card">
+          <b class="num">03</b>
+          <h3 data-en="Free replacement guarantee" data-fr="Garantie de remplacement gratuit">Free replacement guarantee</h3>
+          <p data-en="If a hire leaves, or is dismissed for performance, within the guarantee window, AltiHire runs a replacement search at no additional fee." data-fr="Si une personne recrutée part, ou est licenciée pour insuffisance professionnelle, pendant la période de garantie, AltiHire mène une recherche de remplacement sans honoraires supplémentaires.">If a hire leaves, or is dismissed for performance, within the guarantee window, AltiHire runs a replacement search at no additional fee.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERTICALS -->
+  <section class="section alt" id="verticals">
+    <div class="wrap">
+      <span class="pill" data-en="Verticals" data-fr="Secteurs">Verticals</span>
+      <h2 data-en="Five desks, one standard of proof." data-fr="Cinq pôles, une même exigence de preuve.">Five desks, one standard of proof.</h2>
+      <div class="grid5">
+        <div class="card">
+          <h3 data-en="Operations" data-fr="Opérations">Operations</h3>
+          <p data-en="Country directors, heads of programme and operations, field leadership and programme management." data-fr="Directeurs pays, responsables de programmes et d'opérations, encadrement terrain et gestion de programmes.">Country directors, heads of programme and operations, field leadership and programme management.</p>
+        </div>
+        <div class="card">
+          <h3 data-en="Security" data-fr="Sécurité">Security</h3>
+          <p data-en="Security directors and managers, access specialists, risk advisers and duty-of-care leads." data-fr="Directeurs et responsables sécurité, spécialistes de l'accès, conseillers en risques et responsables du devoir de protection.">Security directors and managers, access specialists, risk advisers and duty-of-care leads.</p>
+        </div>
+        <div class="card">
+          <h3 data-en="Logistics" data-fr="Logistique">Logistics</h3>
+          <p data-en="Supply chain, procurement, fleet, warehousing and logistics coordination for hard environments." data-fr="Chaîne d'approvisionnement, achats, flotte, entreposage et coordination logistique pour environnements difficiles.">Supply chain, procurement, fleet, warehousing and logistics coordination for hard environments.</p>
+        </div>
+        <div class="card">
+          <h3 data-en="Crisis Response" data-fr="Réponse aux crises">Crisis Response</h3>
+          <p data-en="Emergency coordinators, surge leadership and specialists who can deploy into a live response." data-fr="Coordinateurs d'urgence, encadrement de renfort et spécialistes capables de se déployer dans une réponse en cours.">Emergency coordinators, surge leadership and specialists who can deploy into a live response.</p>
+        </div>
+        <div class="card">
+          <h3 data-en="Open Desk" data-fr="Pôle ouvert">Open Desk</h3>
+          <p data-en="Senior mandates that sit between desks — chiefs of staff, advisers and cross-cutting leadership roles." data-fr="Mandats seniors à cheval entre les pôles — chefs de cabinet, conseillers et fonctions de direction transversales.">Senior mandates that sit between desks — chiefs of staff, advisers and cross-cutting leadership roles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <span class="pill" data-en="How we work" data-fr="Notre méthode">How we work</span>
+      <h2 data-en="Nine steps, from agreement to a placement that lasts." data-fr="Neuf étapes, de l'accord à un placement qui dure.">Nine steps, from agreement to a placement that lasts.</h2>
+      <div class="steps">
+        <div class="step"><span class="n" data-en="Step 1" data-fr="Étape 1">Step 1</span><h3 data-en="Agreement" data-fr="Accord">Agreement</h3><p data-en="A signed placement agreement sets the fee, the guarantee window and the standard of service before any search begins." data-fr="Un accord de placement signé fixe les honoraires, la période de garantie et le niveau de service avant le lancement de toute recherche.">A signed placement agreement sets the fee, the guarantee window and the standard of service before any search begins.</p></div>
+        <div class="step"><span class="n" data-en="Step 2" data-fr="Étape 2">Step 2</span><h3 data-en="Intake" data-fr="Cadrage">Intake</h3><p data-en="We take the brief properly: the role, the context, the risks of the duty station and what success looks like at 90 days." data-fr="Nous prenons le besoin au sérieux : le poste, le contexte, les risques du lieu d'affectation et ce que réussir veut dire à 90 jours.">We take the brief properly: the role, the context, the risks of the duty station and what success looks like at 90 days.</p></div>
+        <div class="step"><span class="n" data-en="Step 3" data-fr="Étape 3">Step 3</span><h3 data-en="Longlist in 48 hours" data-fr="Liste longue en 48 heures">Longlist in 48 hours</h3><p data-en="A first longlist from our networks and roster is on the client's desk within 48 hours of intake." data-fr="Une première liste longue, issue de nos réseaux et de notre vivier, est remise au client dans les 48 heures suivant le cadrage.">A first longlist from our networks and roster is on the client's desk within 48 hours of intake.</p></div>
+        <div class="step"><span class="n" data-en="Step 4" data-fr="Étape 4">Step 4</span><h3 data-en="Screen and score" data-fr="Présélection et notation">Screen and score</h3><p data-en="Candidates are screened and scored against the brief — experience, context fit and evidence, not keywords." data-fr="Les candidats sont présélectionnés et notés par rapport au besoin — expérience, adéquation au contexte et preuves, pas des mots-clés.">Candidates are screened and scored against the brief — experience, context fit and evidence, not keywords.</p></div>
+        <div class="step"><span class="n" data-en="Step 5" data-fr="Étape 5">Step 5</span><h3 data-en="Background checks" data-fr="Vérifications d'antécédents">Background checks</h3><p data-en="Checks are run with the candidate's written consent, before any name reaches the client." data-fr="Les vérifications sont menées avec le consentement écrit du candidat, avant que tout nom ne parvienne au client.">Checks are run with the candidate's written consent, before any name reaches the client.</p></div>
+        <div class="step"><span class="n" data-en="Step 6" data-fr="Étape 6">Step 6</span><h3 data-en="Shortlist of three" data-fr="Liste restreinte de trois">Shortlist of three</h3><p data-en="Three background-checked candidates, presented with evidence, within five working days of the signed agreement." data-fr="Trois candidats vérifiés, présentés avec leurs éléments de preuve, dans les cinq jours ouvrables suivant la signature de l'accord.">Three background-checked candidates, presented with evidence, within five working days of the signed agreement.</p></div>
+        <div class="step"><span class="n" data-en="Step 7" data-fr="Étape 7">Step 7</span><h3 data-en="Interviews and offer" data-fr="Entretiens et offre">Interviews and offer</h3><p data-en="The client interviews and decides. AltiHire coordinates, keeps both sides honest on timelines, and steps back from the offer itself — the contract is the employer's." data-fr="Le client entretient et décide. AltiHire coordonne, tient les deux parties à leurs délais, et reste en retrait de l'offre elle-même — le contrat appartient à l'employeur.">The client interviews and decides. AltiHire coordinates, keeps both sides honest on timelines, and steps back from the offer itself — the contract is the employer's.</p></div>
+        <div class="step"><span class="n" data-en="Step 8" data-fr="Étape 8">Step 8</span><h3 data-en="Start date" data-fr="Prise de poste">Start date</h3><p data-en="The success fee falls due when the placed candidate starts. If the start fails inside the guarantee window, the replacement search is free." data-fr="Les honoraires de réussite sont dus lorsque le candidat placé prend son poste. Si la prise de poste échoue pendant la période de garantie, la recherche de remplacement est gratuite.">The success fee falls due when the placed candidate starts. If the start fails inside the guarantee window, the replacement search is free.</p></div>
+        <div class="step"><span class="n" data-en="Step 9" data-fr="Étape 9">Step 9</span><h3 data-en="30 / 90-day check-ins" data-fr="Suivi à 30 et 90 jours">30 / 90-day check-ins</h3><p data-en="We check in with client and candidate at 30 and 90 days, and we hear problems early rather than read about them later." data-fr="Nous faisons le point avec le client et le candidat à 30 et 90 jours, et nous entendons les problèmes tôt plutôt que de les découvrir tard.">We check in with client and candidate at 30 and 90 days, and we hear problems early rather than read about them later.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VETTING -->
+  <section class="section alt" id="vetting">
+    <div class="wrap">
+      <span class="pill" data-en="Vetting" data-fr="Vérifications">Vetting</span>
+      <h2 data-en="Checked before they are introduced. With consent, on the record." data-fr="Vérifiés avant d'être présentés. Avec consentement, et par écrit.">Checked before they are introduced. With consent, on the record.</h2>
+      <p class="muted lead" data-en="Every shortlisted candidate passes the same checks, run with the candidate's written consent and described here in general terms. A candidate who does not consent is not shortlisted." data-fr="Chaque candidat de la liste restreinte passe les mêmes vérifications, menées avec son consentement écrit et décrites ici en termes généraux. Un candidat qui ne consent pas n'est pas retenu.">Every shortlisted candidate passes the same checks, run with the candidate's written consent and described here in general terms. A candidate who does not consent is not shortlisted.</p>
+      <div class="grid2">
+        <div class="card">
+          <h3 data-en="Identity and eligibility" data-fr="Identité et éligibilité">Identity and eligibility</h3>
+          <ul>
+            <li data-en="Identity verification and right to work for the duty station" data-fr="Vérification d'identité et droit de travailler pour le lieu d'affectation">Identity verification and right to work for the duty station</li>
+            <li data-en="Reference checks with named referees" data-fr="Vérification des références auprès de référents nommés">Reference checks with named referees</li>
+            <li data-en="Certification and qualification checks" data-fr="Vérification des certifications et diplômes">Certification and qualification checks</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-en="Integrity screening" data-fr="Contrôle d'intégrité">Integrity screening</h3>
+          <ul>
+            <li data-en="Sanctions, PEP and adverse-media screening" data-fr="Contrôle des listes de sanctions, des personnes politiquement exposées et des sources médiatiques défavorables">Sanctions, PEP and adverse-media screening</li>
+            <li data-en="PSEA declaration — protection from sexual exploitation and abuse" data-fr="Déclaration PSEA — protection contre l'exploitation et les abus sexuels">PSEA declaration — protection from sexual exploitation and abuse</li>
+            <li data-en="Prior-misconduct declaration, honestly asked and honestly answered" data-fr="Déclaration d'antécédents disciplinaires, posée honnêtement et à laquelle il est répondu honnêtement">Prior-misconduct declaration, honestly asked and honestly answered</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VACANCY BOARD -->
+  <section class="section" id="vacancies">
+    <div class="wrap">
+      <span class="pill" data-en="Vacancy board" data-fr="Tableau des postes">Vacancy board</span>
+      <h2 data-en="Verified vacancies from official sources" data-fr="Postes vérifiés, issus de sources officielles">Verified vacancies from official sources</h2>
+      <p class="muted lead" data-en="AltiHire holds no mandates for the roles below, and this board does not imply that it does. AltiHire curates and verifies senior vacancies published by the hiring organisations themselves; applications go to the employer, through the official listing link on each card — never to AltiHire." data-fr="AltiHire ne détient aucun mandat pour les postes ci-dessous, et ce tableau ne le laisse pas entendre. AltiHire sélectionne et vérifie des postes seniors publiés par les organisations qui recrutent elles-mêmes ; les candidatures vont à l'employeur, par le lien officiel figurant sur chaque carte — jamais à AltiHire.">AltiHire holds no mandates for the roles below, and this board does not imply that it does. AltiHire curates and verifies senior vacancies published by the hiring organisations themselves; applications go to the employer, through the official listing link on each card — never to AltiHire.</p>
+
+      <div class="jobs">
+
+        <article class="job">
+          <span class="tag" data-en="Operations · Leadership" data-fr="Opérations · Direction">Operations · Leadership</span>
+          <h3>Head of Programmes — CAR</h3>
+          <p class="org">DanChurchAid</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Bangui, Central African Republic</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>20 November 2026</dd></div>
+          </dl>
+          <footer><a href="https://dca.career.emply.com/en/ad/head-of-programmes-car/ln0lrn" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Crisis Response · Leadership" data-fr="Réponse aux crises · Direction">Crisis Response · Leadership</span>
+          <h3>Global Humanitarian Director</h3>
+          <p class="org">Plan International</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Flexible — where Plan International has an office (Kenya among eligible locations)</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>Friday 20th November 2026</dd></div>
+          </dl>
+          <footer><a href="https://jobs.plan-international.org/job/Flexible-Global-Humanitarian-Director/1455317033/" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations · Leadership" data-fr="Opérations · Direction">Operations · Leadership</span>
+          <h3>Head of Programme</h3>
+          <p class="org">Danish Refugee Council</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Bunia, DR Congo</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>22nd November 2026</dd></div>
+          </dl>
+          <footer><a href="https://drc.ngo/jobs/job/?id=177099" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations · Leadership" data-fr="Opérations · Direction">Operations · Leadership</span>
+          <h3>Head of Programmes</h3>
+          <p class="org">COOPI — Cooperazione Internazionale</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Khartoum, Sudan</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>23-11-2026</dd></div>
+          </dl>
+          <footer><a href="https://coopi.org/en/job-position.html?id=901036" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations · Leadership" data-fr="Opérations · Direction">Operations · Leadership</span>
+          <h3>Deputy Director of Operations for Programme and Development</h3>
+          <p class="org">Geneva Call</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Geneva, Switzerland</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>by November 24th, 2026</dd></div>
+          </dl>
+          <footer><a href="https://www.genevacall.org/join-our-team/" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations · Leadership" data-fr="Opérations · Direction">Operations · Leadership</span>
+          <h3>Country Director, Mali</h3>
+          <p class="org">DanChurchAid</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Bamako, Mali</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>27 November 2026</dd></div>
+          </dl>
+          <footer><a href="https://dca-1.career.emply.com/en/ad/danchurchaid-dca-is-looking-for-a-country-director-for-mali/xav9cf" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Open Desk · Leadership" data-fr="Pôle ouvert · Direction">Open Desk · Leadership</span>
+          <h3>Impact Division Chief of Staff</h3>
+          <p class="org">One Acre Fund</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Kigali, Rwanda</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>01 December 2026</dd></div>
+          </dl>
+          <footer><a href="https://oneacrefund.org/vacancies/impact-division-chief-staff" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations" data-fr="Opérations">Operations</span>
+          <h3>DRC Rotational Senior Associate / Manager (Fixed-term)</h3>
+          <p class="org">One Acre Fund</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Kinshasa or Kimpese, DR Congo</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>23 December 2026</dd></div>
+          </dl>
+          <footer><a href="https://oneacrefund.org/vacancies/drc-rotational-senior-associate-manager-fixed-term" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations · Logistics" data-fr="Opérations · Logistique">Operations · Logistics</span>
+          <h3>Burundi Operations Senior Manager/Director</h3>
+          <p class="org">One Acre Fund</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Muramvya, Burundi</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>30 December 2026</dd></div>
+          </dl>
+          <footer><a href="https://oneacrefund.org/vacancies/burundi-operations-senior-managerdirector?gh_jid=7984655" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+        <article class="job">
+          <span class="tag" data-en="Operations" data-fr="Opérations">Operations</span>
+          <h3>Uganda Field Operations Lead (Fixed-Term)</h3>
+          <p class="org">One Acre Fund</p>
+          <dl>
+            <div><dt data-en="Duty station" data-fr="Lieu d'affectation">Duty station</dt><dd>Jinja, Uganda</dd></div>
+            <div><dt data-en="Closing date" data-fr="Date de clôture">Closing date</dt><dd>01 February 2027</dd></div>
+          </dl>
+          <footer><a href="https://oneacrefund.org/vacancies/uganda-field-operations-lead-fixed-term" target="_blank" rel="noopener noreferrer" data-en="Official listing ↗" data-fr="Annonce officielle ↗">Official listing ↗</a></footer>
+        </article>
+
+      </div>
+
+      <p class="verify-line" data-en="Every vacancy verified against its official source on 12 November 2026. Reviewer: Daniel Mwendanga. Rechecked weekly and again 48 hours before closing; withdrawn postings are removed the same business day." data-fr="Chaque poste a été vérifié auprès de sa source officielle le 12 novembre 2026. Vérificateur : Daniel Mwendanga. Revérifié chaque semaine, puis à nouveau 48 heures avant la clôture ; les annonces retirées sont supprimées le jour ouvrable même.">Every vacancy verified against its official source on 12 November 2026. Reviewer: Daniel Mwendanga. Rechecked weekly and again 48 hours before closing; withdrawn postings are removed the same business day.</p>
+    </div>
+  </section>
+
+  <!-- OPENING SOON -->
+  <section class="section alt" id="opening">
+    <div class="wrap">
+      <span class="pill" data-en="Opening soon" data-fr="Ouverture prochaine">Opening soon</span>
+      <h2 data-en="Intake opens soon. The door, meanwhile, is an email." data-fr="L'ouverture est proche. En attendant, la porte, c'est un courriel.">Intake opens soon. The door, meanwhile, is an email.</h2>
+      <div class="grid2">
+        <div class="notice">
+          <h3 data-en="For hiring organisations" data-fr="Pour les organisations qui recrutent">For hiring organisations</h3>
+          <p data-en="Client requests and roster registration open soon. Until then, write to &lt;a href='mailto:info@altimentumglobal.com'&gt;info@altimentumglobal.com&lt;/a&gt;." data-fr="Les demandes des clients et l'inscription au vivier ouvriront bientôt. En attendant, écrivez à &lt;a href='mailto:info@altimentumglobal.com'&gt;info@altimentumglobal.com&lt;/a&gt;.">Client requests and roster registration open soon. Until then, write to <a href="mailto:info@altimentumglobal.com">info@altimentumglobal.com</a>.</p>
+        </div>
+        <div class="notice">
+          <h3 data-en="For candidates" data-fr="Pour les candidats">For candidates</h3>
+          <p data-en="Client requests and roster registration open soon. Until then, write to &lt;a href='mailto:info@altimentumglobal.com'&gt;info@altimentumglobal.com&lt;/a&gt;." data-fr="Les demandes des clients et l'inscription au vivier ouvriront bientôt. En attendant, écrivez à &lt;a href='mailto:info@altimentumglobal.com'&gt;info@altimentumglobal.com&lt;/a&gt;.">Client requests and roster registration open soon. Until then, write to <a href="mailto:info@altimentumglobal.com">info@altimentumglobal.com</a>.</p>
+          <p style="margin-top:12px" data-en="Registration will never cost a candidate anything. If anyone asks you to pay in AltiHire's name, it is not AltiHire — write to the address above and tell us." data-fr="L'inscription ne coûtera jamais rien à un candidat. Si quelqu'un vous demande de payer au nom d'AltiHire, ce n'est pas AltiHire — écrivez à l'adresse ci-dessus et signalez-le-nous.">Registration will never cost a candidate anything. If anyone asks you to pay in AltiHire's name, it is not AltiHire — write to the address above and tell us.</p>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:26px" data-en="This page collects no personal data: there are no forms, no sign-ups and no uploads on this site. Contact is by email only, and anything you send by email is handled under AltiMentum Global's direction." data-fr="Cette page ne collecte aucune donnée personnelle : il n'y a ni formulaire, ni inscription, ni téléversement sur ce site. Le contact se fait par courriel uniquement, et tout ce que vous envoyez par courriel est traité sous la direction d'AltiMentum Global.">This page collects no personal data: there are no forms, no sign-ups and no uploads on this site. Contact is by email only, and anything you send by email is handled under AltiMentum Global's direction.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap row">
+    <div>
+      <a class="brand" href="#top">Alti<span>Hire</span></a>
+      <small style="display:block;margin-top:8px" data-en="A brand of AltiMentum Global LLC" data-fr="Une marque d'AltiMentum Global LLC">A brand of AltiMentum Global LLC</small>
+      <small style="display:block" data-en="Daniel Mwendanga, Managing Director" data-fr="Daniel Mwendanga, Directeur général">Daniel Mwendanga, Managing Director</small>
+    </div>
+    <div>
+      <small style="display:block" data-en="Placement only. AltiHire never employs, pays, deploys or runs payroll for placed candidates; the hiring organisation employs." data-fr="Placement uniquement. AltiHire n'emploie, ne paie, ne déploie et ne gère la paie d'aucun candidat placé ; c'est l'organisation qui recrute qui emploie.">Placement only. AltiHire never employs, pays, deploys or runs payroll for placed candidates; the hiring organisation employs.</small>
+      <small style="display:block" data-en="Candidates never pay anything, ever." data-fr="Les candidats ne paient jamais rien, jamais.">Candidates never pay anything, ever.</small>
+      <small style="display:block">Contact: <a href="mailto:info@altimentumglobal.com">info@altimentumglobal.com</a></small>
+      <small style="display:block">© 2026 AltiMentum Global LLC</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+function setLang(lang){
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v = el.getAttribute('data-' + lang);
+    if(v !== null){ el.innerHTML = v; }
+  });
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+  try{ localStorage.setItem('altihire-lang', lang); }catch(e){}
+}
+(function(){
+  var saved = null;
+  try{ saved = localStorage.getItem('altihire-lang'); }catch(e){}
+  if(saved === 'fr'){ setLang('fr'); }
+})();
+</script>
+</body>
+</html>
